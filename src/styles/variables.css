@@ -1,0 +1,22 @@
+:root {
+  --color-bg: #080B12;
+  --color-secondary-bg: #101522;
+  --color-card-bg: #121A29;
+  --color-primary-accent: #A78BFA;
+  --color-secondary-accent: #38BDF8;
+  --color-highlight: #34D399;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  --font-heading: 'Space Grotesk', -apple-system, sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --glass-bg: rgba(18, 26, 41, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --glass-blur: 16px;
+
+  --accent-glow-primary: rgba(167, 139, 250, 0.15);
+  --accent-glow-secondary: rgba(56, 189, 248, 0.15);
+}
