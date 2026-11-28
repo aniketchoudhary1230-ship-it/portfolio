@@ -1,8 +1,8 @@
-# 🚀 Adarsh Kumar — Personal Developer & AI Engineer Portfolio
+# 🚀 Aniket Choudhary — Personal Developer & AI Engineer Portfolio
 
 <div align="center">
 
-![Portfolio Banner](https://img.shields.io/badge/Adarsh_Kumar-AI_Engineer_%26_Developer-A78BFA?style=for-the-badge&logo=codeforces&logoColor=white)
+![Portfolio Banner](https://img.shields.io/badge/Aniket_Choudhary-AI_Engineer_%26_Developer-A78BFA?style=for-the-badge&logo=codeforces&logoColor=white)
 ![React](https://img.shields.io/badge/React_18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>Building Intelligent Systems. Engineering the Future.</b><br>
-  A premium, futuristic personal portfolio engineered for <b>Adarsh Kumar</b> — Software Developer, AI Engineer, and Machine Learning Enthusiast.
+  A premium, futuristic personal portfolio engineered for <b>Aniket Choudhary</b> — Software Developer, AI Engineer, and Machine Learning Enthusiast.
 </p>
 
 [Explore Website](#-features-and-pages) • [Architecture](#-project-architecture) • [Quick Start](#-quick-start) • [Customization Guide](#-how-to-customize-your-portfolio) • [Deployment](#-deployment-guide)

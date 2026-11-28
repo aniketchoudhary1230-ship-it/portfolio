@@ -67,7 +67,7 @@ export const Resume: React.FC = () => {
             ) : (
               <Button
                 href={personalData.resumePdfPath}
-                download="Adarsh_Kumar_Resume.pdf"
+                download="Aniket_Choudhary_Resume.pdf"
                 variant="primary"
                 size="sm"
                 icon={Download}

@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
             <Link to="/" className="inline-flex items-center gap-2 text-primary-text group">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary-accent to-secondary-accent p-[1px]">
                 <div className="w-full h-full bg-[#080B12] rounded-[7px] flex items-center justify-center font-mono text-xs font-bold text-primary-accent">
-                  AK
+                  AC
                 </div>
               </div>
               <span className="font-heading font-bold text-lg tracking-wider text-primary-text">

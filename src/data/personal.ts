@@ -28,8 +28,8 @@ export interface PersonalInfo {
 }
 
 export const personalData: PersonalInfo = {
-  name: "Adarsh Kumar",
-  tagline: "Hey, I'm Adarsh Kumar.",
+  name: "Aniket Choudhary",
+  tagline: "Hey, I'm Aniket Choudhary.",
   subheading: "Building Intelligent Systems. Engineering the Future.",
   bioIntro: "I'm a Software Developer and AI Engineer passionate about building intelligent applications, exploring emerging technologies, and solving real-world problems through code.",
   detailedBio: [
@@ -37,12 +37,12 @@ export const personalData: PersonalInfo = {
     "My technical focus spans across Python development, Deep Learning, Generative AI & LLMs, autonomous AI agents, and prompt engineering, alongside a solid grounding in cybersecurity fundamentals and cloud architectures.",
     "I believe in building software that is not only mathematically sound and performant, but also engineered to solve tangible real-world challenges through clean, maintainable code."
   ],
-  email: "contact.adarshkumar.dev@gmail.com", // Editable placeholder
+  email: "aniketchoudhary1230@gmail.com",
   location: "India",
   availabilityStatus: "Open to Opportunities",
   isOpenToWork: true,
   profileImage: "/images/profile/placeholder-avatar.svg",
-  resumePdfPath: "/resume/Adarsh_Kumar_Resume.pdf",
+  resumePdfPath: "/resume/Aniket_Choudhary_Resume.pdf",
   animatedRoles: [
     "Software Developer",
     "AI Engineer",
@@ -50,9 +50,9 @@ export const personalData: PersonalInfo = {
     "Generative AI Explorer"
   ],
   socialLinks: {
-    github: "https://github.com", // Replace with your GitHub handle
-    linkedin: "https://linkedin.com/in", // Replace with your LinkedIn handle
-    email: "mailto:contact.adarshkumar.dev@gmail.com",
+    github: "https://github.com/aniketchoudhary1230-ship-it",
+    linkedin: "https://linkedin.com/in",
+    email: "mailto:aniketchoudhary1230@gmail.com",
     twitter: "https://x.com"
   },
   technicalFocus: [

@@ -11,7 +11,7 @@ export const ExperienceTimeline: React.FC = () => {
         <AlertCircle className="w-5 h-5 text-secondary-accent flex-shrink-0 mt-0.5" />
         <div className="text-xs font-mono text-secondary-text leading-relaxed">
           <span className="text-primary-text font-semibold">Editable Internship Placeholders: </span>
-          Adarsh has completed multiple internships. To preserve 100% honesty and accuracy, clean editable templates are established below ready to be customized in <code className="text-secondary-accent">src/data/experience.ts</code>.
+          Aniket has completed multiple internships. To preserve 100% honesty and accuracy, clean editable templates are established below ready to be customized in <code className="text-secondary-accent">src/data/experience.ts</code>.
         </div>
       </div>
 

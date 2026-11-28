@@ -12,7 +12,7 @@ portfolio/
 │   │   ├── certificates/                  # Certificate credentials preview
 │   │   └── backgrounds/                   # Background overlays
 │   ├── resume/
-│   │   └── Adarsh_Kumar_Resume.pdf        # Configurable PDF Resume
+│   │   └── Aniket_Choudhary_Resume.pdf    # Configurable PDF Resume
 │   ├── favicon.svg                        # Branding SVG Favicon
 │   ├── robots.txt                         # Search Crawler Rules
 │   └── sitemap.xml                        # Production Sitemap

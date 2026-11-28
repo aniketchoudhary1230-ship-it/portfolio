@@ -53,18 +53,18 @@ export const Navbar: React.FC = () => {
           <Link
             to="/"
             className="flex items-center gap-2 group text-primary-text focus:outline-none"
-            aria-label="Adarsh Kumar Home"
+            aria-label="Aniket Choudhary Home"
           >
             <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-accent via-secondary-accent to-highlight p-[1.5px] transition-transform duration-300 group-hover:scale-105">
               <div className="w-full h-full bg-[#080B12] rounded-[10px] flex items-center justify-center">
                 <span className="font-mono text-sm font-bold bg-gradient-to-r from-primary-accent to-secondary-accent bg-clip-text text-transparent">
-                  AK
+                  AC
                 </span>
               </div>
             </div>
             <div className="flex flex-col">
               <span className="font-heading font-bold text-base tracking-wider text-primary-text group-hover:text-primary-accent transition-colors">
-                ADARSH.K
+                ANIKET.C
               </span>
               <span className="text-[10px] font-mono text-secondary-text tracking-widest uppercase flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-highlight inline-block animate-pulse"></span>

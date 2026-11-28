@@ -16,7 +16,7 @@ app.get('/api/health', (req, res) => {
   res.json({
     status: 'healthy',
     timestamp: new Date().toISOString(),
-    service: 'Adarsh Kumar Portfolio Contact API',
+    service: 'Aniket Choudhary Portfolio Contact API',
   });
 });
 

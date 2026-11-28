@@ -38,7 +38,7 @@ export async function sendContactEmail(payload: EmailPayload): Promise<EmailResu
     // In production environment with configured credentials:
     return {
       success: true,
-      message: 'Your message was sent successfully to Adarsh Kumar.',
+      message: 'Your message was sent successfully to Aniket Choudhary.',
     };
   } catch (error: any) {
     console.error('[Contact Service Error]:', error);

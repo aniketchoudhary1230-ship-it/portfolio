@@ -48,7 +48,7 @@ const avatarSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"
   <circle cx="300" cy="110" r="4" fill="#A78BFA"/>
   <line x1="300" y1="110" x2="260" y2="150" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5"/>
   <circle cx="200" cy="340" r="5" fill="#34D399"/>
-  <text x="200" y="325" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="3">ADARSH KUMAR</text>
+  <text x="200" y="325" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="3">ANIKET CHOUDHARY</text>
   <text x="200" y="365" fill="#38BDF8" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1.5">&lt;AI ENGINEER /&gt;</text>
 </svg>`;
 fs.writeFileSync('public/images/profile/placeholder-avatar.svg', avatarSvg);
